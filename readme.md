@@ -48,7 +48,7 @@ As variáveis `{{n}}` cadastradas na Meta receberão os seguintes dados vindos d
 
 ## 🛠️ Configuração Rápida
 
-1. **Endpoint**: `https://graph.facebook.com/v25.0/ID_DO_NUMERO/`
+1. **Endpoint**: `https://graph.facebook.com/v27.0/ID_DO_NUMERO/`
 2. **Token**: Insira o Token de Acesso Permanente da Meta.
 3. **Mapeamento**: No painel do addon, insira os nomes dos templates conforme aprovados na Meta (ex: `fatura_gerada`).
 
